@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" type="image/png" href="img/logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+    integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+    integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <div class="container">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand flex-grow-1" href="index.html"><img src="./img/logo.png" alt=""></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav flex-grow-1">
+            <li class="nav-item ms-3">
+              <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link" href="shop.html">SHOP</a>
+            </li>
+            <li class="nav-item dropdown pages">
+              <a class="nav-link ms-3 " href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                PAGES
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="shopdetails.html">Shop Details</a></li>
+                <li><a class="dropdown-item" href="cart.html">Shopping Cart</a></li>
+                <li><a class="dropdown-item" href="checkout.html">Check Out</a></li>
+                <li><a class="dropdown-item" href="blogdetails.html">Blog Details</a></li>
+              </ul>
+            </li>
+            <li class="nav-item ms-3">
+              <a class="nav-link" href="blog.html">BLOG</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link ms-3" href="contact.html">CONTACT</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <li class="nav-item ms-3">
+              <a class="nav-link" href="#"><i class="fa-solid fa-heart"></i></a>
+            </li>
+
+            <!-- Button trigger modal -->
+            <!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button> -->
+
+            <!-- Modal -->
+            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+              aria-hidden="true">
+              <div class="modal-dialog">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                    ...
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Save changes</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i class="fa-solid fa-basket-shopping"></i></i></a>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+  <!-- all departments -->
+  <div class="container">
+    <div class="d-flex flex-row mb-3 justify-content-evenly">
+      <div class="p-2">
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button fw-bolder fs-5" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne"
+                style="background-color: #7fad39; color:white;">
+                <i class="fa-solid fa-bars me-3"></i> All Departments
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse " aria-labelledby="headingOne"
+              data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <ul class="list-unstyled fs-5">
+                  <li><a href="#">Fresh Meat</a></li>
+                  <li><a href="#">Vegetables</a></li>
+                  <li><a href="#">Fruit & nut gifts</a></li>
+                  <li><a href="#">Fresh Berries</a></li>
+                  <li><a href="#">Ocean Foot</a></li>
+                  <li><a href="#">Butter & Eggs</a></li>
+                  <li><a href="#">Fastfood</a></li>
+                  <li><a href="#">Fresh Onion</a></li>
+                  <li><a href="#">Papaya & Crisps</a></li>
+                  <li><a href="#">Oatmeal</a></li>
+                  <li><a href="#">Fresh Bananas</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-2">
+        <div class="input-group mb-3">
+          <input type="text" class="form-control p-3 px-5" placeholder="What do you need"
+            aria-label="Recipient's username" aria-describedby="basic-addon2">
+          <span class="input-group-text p-3" id="basic-addon2"
+            style="background-color: #7fad39; color: white;">SEARCH</span>
+        </div>
+      </div>
+
+      <div class="p-2">
+        <div class="d-flex">
+          <div class="bg-light p-4 rounded-circle fs-4"><i class="fa-solid fa-phone" style="color:#7fad39;"></i></div>
+          <div class="ms-3">
+            <h5>+65 11.188.888</h5>
+            <p>Support 24/7 time</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- heading -->
+  <div class="container-fluid my-4">
+    <div class="position-relative">
+      <img src="img/breadcrumb.jpg" alt="" width="100%" height="150px">
+      <div class="position-absolute top-50 start-50 translate-middle text-white">
+        <h1 class="fw-bolder">Checkout</h1>
+        <a href="index.html" class="text-white ms-1 fw-bolder text-decoration-none">Home</a><span> - Checkout</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- billing details  -->
+  <div class="container">
+    <h3 class="fw-bold">Billing Details</h3>
+    <hr>
+    <div class="row">
+      <div class="col-8">
+        <form class="row g-3">
+          <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">First Name</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputEmail4">
+          </div>
+          <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Last Name</label><sup class="text-danger">*</sup>
+            <input type="password" class="form-control" id="inputPassword4">
+          </div>
+          <div class="col-12">
+            <label for="inputAddress" class="form-label">Country</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputAddress" placeholder="">
+          </div>
+          <div class="col-12">
+            <label for="inputAddress2" class="form-label">Address</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control mb-3" id="inputAddress2" placeholder="Street Address">
+            <input type="text" class="form-control" id="inputAddress2"
+              placeholder="Apartment,suits,units ects(optional)">
+          </div>
+          <div class="col-md-12">
+            <label for="inputCity" class="form-label">Town/City</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputCity">
+          </div>
+          <div class="col-md-12">
+            <label for="inputCity" class="form-label">Country/State</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputCity">
+          </div>
+          <div class="col-md-12">
+            <label for="inputState" class="form-label">Postcode / ZIP</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputCity">
+          </div>
+          <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">Phone</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputEmail4">
+          </div>
+          <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Email</label><sup class="text-danger">*</sup>
+            <input type="email" class="form-control" id="inputPassword4">
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gridCheck">
+              <label class="form-check-label" for="gridCheck">
+                Create an Account?
+              </label>
+              <p class="text-body-secondary">
+                Create an account by entering the information below. If you are a returning customer please login at the
+                top of the page
+              </p>
+            </div>
+          </div>
+          <div class="col-12">
+            <label for="inputAddress" class="form-label">Account Password</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputAddress" placeholder="">
+          </div>
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="gridCheck">
+              <label class="form-check-label" for="gridCheck">
+                Ship to a different address?
+              </label>
+
+            </div>
+          </div>
+          <div class="col-12 mb-4">
+            <label for="inputAddress" class="form-label">Order notes</label><sup class="text-danger">*</sup>
+            <input type="text" class="form-control" id="inputAddress"
+              placeholder="Notes About Your Order,e.g, special notes for Delivery">
+          </div>
+
+        </form>
+      </div>
+      <div class="col-4">
+        <table class="table table-secondary p-4">
+          <thead>
+            <th colspan="2">
+              <h4 class="fw-bold">Your Order</h4>
+            </th>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <ul class="list-unstyled">
+                  <li class="fw-bold">Products</li>
+                  <li>Vegetable's Package</li>
+                  <li>Fresh Vegetable</li>
+                  <li>Organic Bananas</li>
+                </ul>
+              </td>
+              <td>
+                <ul class="list-unstyled">
+                  <li class="fw-bold">Total</li>
+                  <li>$75.99</li>
+                  <li>$151.99</li>
+                  <li>$53.99</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>Subtotal</th>
+              <th>$750.99</th>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <th class="text-danger">$750.99</th>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="gridCheck">
+                  <label class="form-check-label" for="gridCheck">
+                    Create an Account?
+                  </label>
+                  <p class="text-body-secondary">
+                    Create an account by entering the information below. If you are a returning customer please login at
+                    the top of the page
+                  </p>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="gridCheck">
+                  <label class="form-check-label" for="gridCheck">
+                    Check Payment
+                  </label>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="gridCheck">
+                  <label class="form-check-label" for="gridCheck">
+                    Paypal
+                  </label>
+                </div>
+              </td>
+            </tr>
+            <tr class="text-center"><td colspan="2"><button class="btn px-4 fs-5 text-white" style="background-color: #7fad39;">PLACE ORDER</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <!--Footer-->
+  <div class="container-fluid bg-body-tertiary p-5">
+    <div class="row">
+      <div class="col-1"></div>
+      <div class="col-3">
+        <a href="#"><img src="img/logo.png"></a>
+        <ul class="list-unstyled mt-3">
+          <li>Address: 60-49 Road 11378 New York</li>
+          <li>Phone: +65 11.188.888</li>
+          <li>Email: nishantjogi02@gmail.com</li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <h6 class="fw-bolder">Useful Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">About Our Shop</a></li>
+          <li><a href="#">Secure Shopping</a></li>
+          <li><a href="#">Delivery Policy</a></li>
+          <li><a href="#">Our Sitemap</a></li>
+        </ul>
+      </div>
+      <div class="col-2">
+        <ul class="list-unstyled mt-4">
+          <li><a href="#">Who we are?</a></li>
+          <li><a href="#">Our Services</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#">Contacts</a></li>
+          <li><a href="#">Innovation</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="col-3">
+        <h6 class="fw-bolder">Join Our Newsletter Now</h6>
+        <p>Get E-mail updates about our latest shop and special offers.</p>
+        <div class="input-group mb-3">
+          <input type="text" class="form-control p-2" placeholder="Enter Your Email" aria-label="Recipient's username"
+            aria-describedby="basic-addon2">
+          <span class="input-group-text p-2" id="basic-addon2"
+            style="background-color: #7fad39; color: white;">SEARCH</span>
+        </div>
+        <p class="py-4">
+          <a href="#" class="bg-white p-2 rounded-circle text-dark f"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="bg-white p-2 rounded-circle text-dark ms-3 f"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="bg-white p-2 rounded-circle text-dark ms-3 f"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="bg-white p-2 rounded-circle text-dark ms-3 f"><i class="fa-brands fa-pinterest"></i></a>
+        </p>
+      </div>
+      <div class="col-1"></div>
+    </div>
+  </div>
+</body>
+
+</html>
